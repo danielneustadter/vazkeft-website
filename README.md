@@ -1,3 +1,5 @@
+> **Moved.** The Vazkeft LLC website now lives in the [vazkeft/vazkeft.com](https://github.com/vazkeft/vazkeft.com) repository (full history included) and deploys to https://vazkeft.com via GitHub Pages. This copy is archived for reference.
+
 # Vazkeft LLC — Company Website
 
 Static marketing site for Vazkeft LLC, a cybersecurity research & engineering firm
